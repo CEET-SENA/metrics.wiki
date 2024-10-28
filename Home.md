@@ -15,3 +15,5 @@
 # Author
 **Luis Felipe Ariza Vesga** (larizav@sena.edu.co)
 # Descripción
+En esta wiki vamos a discutir el tema de metricas de desempeno para la red privada 4g/5g. Utilizaremos herramientas como iperf, grafana y prometheus.
+# Medicion de latencia y throughput utilizando iperf
